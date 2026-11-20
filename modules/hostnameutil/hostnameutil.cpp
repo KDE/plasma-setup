@@ -128,6 +128,15 @@ HostnameUtil::HostnameUtil(QObject *parent)
         return m_dbusInterface->hostname(); // This property is never empty
     }())
 {
+    // Fixate the hostname. We want to do this here because the incoming hostname may be transient
+    // and if the user does not change the name it would not necessarily persist or be the same name on next boot.
+    const QString trimmed = m_hostname.trimmed();
+    const HostnameValidationResult validationResult = validateHostname(trimmed);
+    if (validationResult != HostnameValidationResult::Valid) {
+        qCWarning(PlasmaSetupHostnameUtil) << "Rejected invalid hostname" << trimmed << hostnameValidationMessage(trimmed);
+    } else {
+        setHostnameOnSystem(trimmed);
+    }
 }
 
 QString HostnameUtil::hostname() const
