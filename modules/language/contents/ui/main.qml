@@ -60,11 +60,7 @@ PlasmaSetupComponents.SetupModule {
                 Layout.fillWidth: true
                 Layout.fillHeight: true
 
-                Component.onCompleted: {
-                    if (background) {
-                        background.visible = true;
-                    }
-                }
+                Kirigami.StyleHints.showFramedBackground: true
 
                 ListView {
                     id: languageListView
