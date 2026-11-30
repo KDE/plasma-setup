@@ -23,6 +23,8 @@ add_executable(plasma-setup
     accountcontroller.h
     displayutil.cpp
     displayutil.h
+    efivar.cpp
+    efivar.h
     initialstartutil.cpp
     initialstartutil.h
     keyboardutil.cpp
@@ -63,6 +65,7 @@ target_link_libraries(plasma-setup
         KF6::Package
         KF6::ConfigGui
         PW::KWorkspace
+        PkgConfig::Efivar
         componentsplugin
         componentspluginplugin
 )

@@ -61,6 +61,8 @@ ecm_setup_version(${PROJECT_VERSION}
 find_package(KF6Screen CONFIG REQUIRED)
 find_package(LibKWorkspace REQUIRED)
 find_package(PkgConfig REQUIRED)
+# TODO optional?
+pkg_check_modules(Efivar REQUIRED IMPORTED_TARGET efivar)
 
 ################# build and install #################
 

@@ -3,6 +3,7 @@
 
 #include "keyboardutil.h"
 
+#include "efivar.h"
 #include "initialstartutil.h"
 #include "plasmasetup_debug.h"
 
@@ -22,6 +23,7 @@ KeyboardUtil::KeyboardUtil(QObject *parent)
     : QObject(parent)
 {
     readCurrentKeyboardLayout();
+    readLoaderKeyboardLayout();
 }
 
 QString KeyboardUtil::layoutName() const
@@ -67,6 +69,11 @@ void KeyboardUtil::setLayoutOptions(const QString &layoutOptions)
 
     m_layoutOptions = layoutOptions;
     Q_EMIT layoutOptionsChanged();
+}
+
+QString KeyboardUtil::loaderKeyboardLayout() const
+{
+    return m_loaderKeyboardLayout;
 }
 
 void KeyboardUtil::applyLayout()
@@ -142,6 +149,12 @@ void KeyboardUtil::readCurrentKeyboardLayout()
     m_layoutName = interface.property("X11Layout").toString();
     m_layoutVariant = interface.property("X11Variant").toString();
     m_layoutOptions = interface.property("X11Options").toString();
+}
+
+void KeyboardUtil::readLoaderKeyboardLayout()
+{
+    m_loaderKeyboardLayout = Efivar::readLoaderVariable(QStringLiteral("LoaderKeyboardLayout"));
+    qCInfo(PlasmaSetup) << "Boot loader keyboard layout:" << m_loaderKeyboardLayout;
 }
 
 #include "moc_keyboardutil.cpp"

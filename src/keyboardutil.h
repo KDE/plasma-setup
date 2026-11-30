@@ -55,6 +55,12 @@ class KeyboardUtil : public QObject
      */
     Q_PROPERTY(QString layoutOptions READ layoutOptions WRITE setLayoutOptions NOTIFY layoutOptionsChanged)
 
+    /*!
+     * The keyboard layout reported by the boot loader through the UEFI
+     * LoaderKeyboardLayout variable, as a BCP 47 language tag (e.g. "de-DE").
+     */
+    Q_PROPERTY(QString loaderKeyboardLayout READ loaderKeyboardLayout CONSTANT)
+
 public:
     explicit KeyboardUtil(QObject *parent = nullptr);
 
@@ -66,6 +72,8 @@ public:
 
     QString layoutOptions() const;
     void setLayoutOptions(const QString &layoutOptions);
+
+    QString loaderKeyboardLayout() const;
 
     /**
      * Applies the current keyboard layout choices to the current user and the system default.
@@ -93,7 +101,13 @@ private:
      */
     void readCurrentKeyboardLayout();
 
+    /**
+     * Reads the LoaderKeyboardLayout EFI variable reported by the boot loader.
+     */
+    void readLoaderKeyboardLayout();
+
     QString m_layoutName;
     QString m_layoutVariant;
     QString m_layoutOptions;
+    QString m_loaderKeyboardLayout;
 };

@@ -35,6 +35,10 @@ PlasmaSetupComponents.SetupModule {
         layoutsView.currentIndex = layoutsProxy.findCurrentLayoutIndex();
         // Set the initial current variant to the system's current variant.
         variantView.currentIndex = variantProxy.findCurrentVariantIndex();
+        // In doubt, just select the first variant.
+        if (layoutsView.currentIndex > -1 && variantView.currentIndex === -1) {
+            variantView.currentIndex = 0;
+        }
         // Reset the highlight move duration to the default value.
         layoutsView.highlightMoveDuration = -1;
         variantView.highlightMoveDuration = -1;
@@ -50,27 +54,50 @@ PlasmaSetupComponents.SetupModule {
         sourceModel: layoutModel
         searchString: ""
 
-        // Returns the index matching the system's current keyboard layout, or -1 if not found.
-        function findCurrentLayoutIndex(): int {
-            // If there are multiple layouts configured (e.g. "us,ru") we only want to consider the
-            // second one for layout selection — in such a case the first one should be `us` to
-            // pair with a non-latin layout.
-            const layoutName = KeyboardUtil.layoutName.split(",").pop().trim();
-
-            // Iterate through the rows to find the layout that matches the system's current layout.
+        function findLayoutIndex(layoutName : string) : int {
+            // Iterate through the rows to find the layout that matches the layout.
             for (let i = 0; i < rowCount(); i++) {
                 const proxyIndex = index(i, 0);
-                const shortName = data(proxyIndex, KItemModels.KRoleNames.role("shortName"));
-                const description = data(proxyIndex, KItemModels.KRoleNames.role("description"));
+                const shortName = proxyIndex.data(KItemModels.KRoleNames.role("shortName"));
+                const description = proxyIndex.data(KItemModels.KRoleNames.role("description"));
 
                 if (shortName === layoutName) {
-                    console.warn("Found keyboard layout matching system default:", shortName, description);
+                    console.warn("Found keyboard layout:", shortName, description);
                     return i;
                 }
             }
 
-            console.warn("No keyboard layout matching system default found for layout name:", layoutName);
+            console.warn("No keyboard layout for layout name:", layoutName);
             return -1; // Not found
+        }
+
+        // Returns the index matching the system's current keyboard layout, or -1 if not found.
+        function findCurrentLayoutIndex(): int {
+            let index = -1;
+
+            // Try UEFI keyboard language first, "de-AT" should search for short name "at"
+            // first and then "de".
+            const loaderKeyboardLayoutParts = KeyboardUtil.loaderKeyboardLayout.split("-");
+
+            const region = loaderKeyboardLayoutParts.pop();
+            if (region) {
+                index = findLayoutIndex(region.toLowerCase());
+            }
+
+            if (index === -1) {
+                const language = loaderKeyboardLayoutParts.shift();
+                index = findLayoutIndex(language);
+            }
+
+            // If there are multiple layouts configured (e.g. "us,ru") we only want to consider the
+            // second one for layout selection — in such a case the first one should be `us` to
+            // pair with a non-latin layout.
+            if (index === -1) {
+                const layoutName = KeyboardUtil.layoutName.split(",").pop().trim();
+                index = findLayoutIndex(layoutName);
+            }
+
+            return index;
         }
     }
 
