@@ -108,8 +108,7 @@ void PrepareUtil::setUsingDarkTheme(bool usingDarkTheme)
 
 QStringList PrepareUtil::welcomeGreetings(bool isMobile) const
 {
-    const char *text = isMobile ? "Welcome to<br/><b>Plasma Mobile</b>" : "Welcome to<br/><b>Plasma Desktop</b>";
-    const KLocalizedString source = ki18nd("org.kde.plasmasetup", text);
+    const KLocalizedString source = isMobile ? ki18n("Welcome to<br/><b>Plasma Mobile</b>") : ki18n("Welcome to<br/><b>Plasma Desktop</b>");
 
     // Shown first, matches the language every other i18n() string on this
     // screen (e.g. the "Begin Setup" button) is already in. Falls back to
