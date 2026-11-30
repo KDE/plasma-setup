@@ -44,7 +44,7 @@ Item {
         id: greetingRotationTimer
         interval: root.greetingHoldDuration + root.greetingFadeDuration
         repeat: true
-        running: root.landingActive && Kirigami.Units.longDuration > 1
+        running: root.landingActive && Kirigami.Units.longDuration > 1 && root.welcomeGreetings.length > 1
         onTriggered: {
             root.greetingOpacity = 0;
             greetingFadeInTimer.restart();
