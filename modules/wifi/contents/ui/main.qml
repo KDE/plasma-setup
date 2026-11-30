@@ -80,11 +80,7 @@ PlasmaSetupComponents.SetupModule {
                 Layout.fillWidth: true
                 visible: enabledConnections.wirelessEnabled && count > 0
 
-                Component.onCompleted: {
-                    if (background) {
-                        background.visible = true;
-                    }
-                }
+                Kirigami.StyleHints.showFramedBackground: true
 
                 // number of visible entries
                 property int count: 0
@@ -127,11 +123,7 @@ PlasmaSetupComponents.SetupModule {
                 Layout.fillHeight: true
                 visible: enabledConnections.wirelessEnabled
 
-                Component.onCompleted: {
-                    if (background) {
-                        background.visible = true;
-                    }
-                }
+                Kirigami.StyleHints.showFramedBackground: true
 
                 ListView {
                     clip: true
