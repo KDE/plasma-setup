@@ -2,6 +2,7 @@
 SPDX-FileCopyrightText: 2024 Evgeny Chesnokov <echesnokov@astralinux.ru>
 SPDX-FileCopyrightText: 2025 Kristen McWilliam <kristen@kde.org>
 SPDX-FileCopyrightText: 2026 Onat Ribar <onatribar@gmail.com>
+SPDX-FileCopyrightText: 2026 Kai Uwe Broulik <kde@broulik.de>
 
 SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -40,48 +41,14 @@ PlasmaSetupComponents.SetupModule {
         searchField.forceActiveFocus();
     }
 
-    KCMKeyboard.LayoutSearchModel {
-        id: layoutSearchProxy
-        sourceModel: KCMKeyboard.LayoutModel {}
-        searchString: ""
+    KCMKeyboard.LayoutModel {
+        id: layoutModel
     }
 
-    KItemModels.KSortFilterProxyModel {
+    KCMKeyboard.LayoutSearchModel {
         id: layoutsProxy
-        sourceModel: layoutSearchProxy
-        sortRoleName: "searchScore"
-        sortOrder: Qt.AscendingOrder
-
-        filterRowCallback: function (row, parent) {
-            const modelIndex = sourceModel.index(row, 0, parent);
-            const currentVariantName = modelIndex.data(KItemModels.KRoleNames.role("variantName"));
-            const description = modelIndex.data(KItemModels.KRoleNames.role("description"));
-
-            if (currentVariantName !== '') {
-                return false;
-            }
-
-            if (searchField.text.length > 0) {
-                const score = modelIndex.data(KItemModels.KRoleNames.role("searchScore"));
-                if (score !== 0) {
-                    return true;
-                }
-                const shortNameRole = KItemModels.KRoleNames.role("shortName");
-                const currentName = modelIndex.data(shortNameRole);
-                const searchScoreRole = KItemModels.KRoleNames.role("searchScore");
-                for (let i = 0; i < sourceModel.rowCount(); i++) {
-                    const index = sourceModel.index(i, 0, parent);
-                    const name = sourceModel.data(index, shortNameRole);
-                    const variantSearchScore = sourceModel.data(index, searchScoreRole);
-                    if (name === currentName && variantSearchScore > 100) {
-                        return true;
-                    }
-                }
-                return false;
-            }
-
-            return true;
-        }
+        sourceModel: layoutModel
+        searchString: ""
 
         // Returns the index matching the system's current keyboard layout, or -1 if not found.
         function findCurrentLayoutIndex(): int {
@@ -107,32 +74,11 @@ PlasmaSetupComponents.SetupModule {
         }
     }
 
-    KItemModels.KSortFilterProxyModel {
+    KCMKeyboard.VariantsModel {
         id: variantProxy
-        sourceModel: layoutSearchProxy
-        sortRoleName: "searchScore"
-        sortOrder: Qt.AscendingOrder
-
-        filterRowCallback: function (row, parent) {
-            if (!layoutsView.currentItem) {
-                return false;
-            }
-
-            const modelIndex = sourceModel.index(row, 0, parent);
-            const currentName = modelIndex.data(KItemModels.KRoleNames.role("shortName"));
-            const selectedName = layoutsView.currentItem.shortName;
-
-            if (currentName !== selectedName) {
-                return false;
-            }
-
-            if (searchField.text.length > 0) {
-                const searchScore = modelIndex.data(KItemModels.KRoleNames.role("searchScore"));
-                return searchScore > 100;
-            }
-
-            return true;
-        }
+        searchString: ""
+        shortName: layoutsView.currentItem?.shortName ?? ""
+        sourceModel: layoutModel
 
         // Returns the index matching the system's current keyboard layout variant, or -1 if not found.
         function findCurrentVariantIndex(): int {
@@ -193,7 +139,9 @@ PlasmaSetupComponents.SetupModule {
                 id: searchField
                 Layout.fillWidth: true
                 onAccepted: {
-                    layoutSearchProxy.searchString = searchField.text.trim();
+                    const search = searchField.text.trim();
+                    layoutsProxy.searchString = search;
+                    variantProxy.searchString = search;
                 }
             }
 
@@ -215,10 +163,6 @@ PlasmaSetupComponents.SetupModule {
                         delegate: LayoutDelegate {}
                         keyNavigationEnabled: true
                         activeFocusOnTab: true
-
-                        onCurrentIndexChanged: {
-                            variantProxy.invalidateFilter();
-                        }
                     }
                 }
 
