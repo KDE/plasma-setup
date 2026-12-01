@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kiss\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"POT-Creation-Date: 2026-12-01 01:02+0000\n"
 "PO-Revision-Date: 2026-11-03 19:53+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -299,6 +299,16 @@ msgstr "搜尋語言…"
 msgid "Dark Theme"
 msgstr "暗色主題"
 
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Mobile</b>"
+msgstr "歡迎來到<br/><b>Plasma 行動</b>"
+
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Desktop</b>"
+msgstr "歡迎來到<br/><b>Plasma 桌面</b>"
+
 #: modules/time/contents/ui/main.qml:42
 #, kde-format
 msgid "Select your time zone."
@@ -378,12 +388,6 @@ msgstr "確認"
 msgctxt "@action:button"
 msgid "Finish"
 msgstr "完成"
-
-#~ msgid "Welcome to<br/><b>Plasma Mobile</b>"
-#~ msgstr "歡迎來到<br/><b>Plasma 行動</b>"
-
-#~ msgid "Welcome to<br/><b>Plasma Desktop</b>"
-#~ msgstr "歡迎來到<br/><b>Plasma 桌面</b>"
 
 #~ msgid "Adjust the size of elements on the screen."
 #~ msgstr "請調整螢幕上元素的大小。"

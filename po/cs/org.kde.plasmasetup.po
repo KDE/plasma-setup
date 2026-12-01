@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kiss\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"POT-Creation-Date: 2026-12-01 01:02+0000\n"
 "PO-Revision-Date: 2026-10-20 13:13+0200\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -308,6 +308,16 @@ msgstr "Vyhledat jazyky..."
 msgid "Dark Theme"
 msgstr "Tmavý motiv"
 
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Mobile</b>"
+msgstr "Vítejte v prostředí<br/><b>Plasma Mobile</b>"
+
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Desktop</b>"
+msgstr "Vítejte v prostředí <br/><b>Pracovní plochy Plasma</b>"
+
 #: modules/time/contents/ui/main.qml:42
 #, kde-format
 msgid "Select your time zone."
@@ -388,9 +398,3 @@ msgstr "Potvrdit"
 msgctxt "@action:button"
 msgid "Finish"
 msgstr "Dokončit"
-
-#~ msgid "Welcome to<br/><b>Plasma Mobile</b>"
-#~ msgstr "Vítejte v prostředí<br/><b>Plasma Mobile</b>"
-
-#~ msgid "Welcome to<br/><b>Plasma Desktop</b>"
-#~ msgstr "Vítejte v prostředí <br/><b>Pracovní plochy Plasma</b>"

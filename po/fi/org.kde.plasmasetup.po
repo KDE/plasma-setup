@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kiss\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"POT-Creation-Date: 2026-12-01 01:02+0000\n"
 "PO-Revision-Date: 2026-02-25 18:50+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -303,6 +303,16 @@ msgstr "Etsi kieliä…"
 msgid "Dark Theme"
 msgstr "Tumma teema"
 
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Mobile</b>"
+msgstr "Tervetuloa<br/><b>Plasma Mobileen</b>"
+
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Desktop</b>"
+msgstr "Tervetuloa<br/><b>Plasma-työpöydälle</b>"
+
 #: modules/time/contents/ui/main.qml:42
 #, kde-format
 msgid "Select your time zone."
@@ -384,12 +394,6 @@ msgstr "Vahvista salasana"
 msgctxt "@action:button"
 msgid "Finish"
 msgstr "Viimeistele"
-
-#~ msgid "Welcome to<br/><b>Plasma Mobile</b>"
-#~ msgstr "Tervetuloa<br/><b>Plasma Mobileen</b>"
-
-#~ msgid "Welcome to<br/><b>Plasma Desktop</b>"
-#~ msgstr "Tervetuloa<br/><b>Plasma-työpöydälle</b>"
 
 #~ msgid "Adjust the size of elements on the screen."
 #~ msgstr "Säädä näyttöalkioiden kokoa."

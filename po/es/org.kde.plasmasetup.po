@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: org.kde.plasmasetup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"POT-Creation-Date: 2026-12-01 01:02+0000\n"
 "PO-Revision-Date: 2026-10-20 12:21+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -312,6 +312,16 @@ msgstr "Buscar idiomas…"
 msgid "Dark Theme"
 msgstr "Tema oscuro"
 
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Mobile</b>"
+msgstr "Bienvenido a<br/><b>Plasma Móvil</b>"
+
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Desktop</b>"
+msgstr "Bienvenido al<br/><b>Escritorio Plasma</b>"
+
 #: modules/time/contents/ui/main.qml:42
 #, kde-format
 msgid "Select your time zone."
@@ -393,9 +403,3 @@ msgstr "Confirmar"
 msgctxt "@action:button"
 msgid "Finish"
 msgstr "Terminar"
-
-#~ msgid "Welcome to<br/><b>Plasma Mobile</b>"
-#~ msgstr "Bienvenido a<br/><b>Plasma Móvil</b>"
-
-#~ msgid "Welcome to<br/><b>Plasma Desktop</b>"
-#~ msgstr "Bienvenido al<br/><b>Escritorio Plasma</b>"

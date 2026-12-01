@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-setup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"POT-Creation-Date: 2026-12-01 01:02+0000\n"
 "PO-Revision-Date: 2026-11-03 20:25+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -305,6 +305,16 @@ msgstr "חיפוש שפות…"
 msgid "Dark Theme"
 msgstr "ערכת עיצוב כהה"
 
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Mobile</b>"
+msgstr "ברוך בואך אל<br/><b>פלזמה לניידים</b>"
+
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Desktop</b>"
+msgstr "ברוך בואך<br/><b>לשולחן העבודה פלזמה</b>"
+
 #: modules/time/contents/ui/main.qml:42
 #, kde-format
 msgid "Select your time zone."
@@ -384,12 +394,6 @@ msgstr "אישור"
 msgctxt "@action:button"
 msgid "Finish"
 msgstr "סיום"
-
-#~ msgid "Welcome to<br/><b>Plasma Mobile</b>"
-#~ msgstr "ברוך בואך אל<br/><b>פלזמה לניידים</b>"
-
-#~ msgid "Welcome to<br/><b>Plasma Desktop</b>"
-#~ msgstr "ברוך בואך<br/><b>לשולחן העבודה פלזמה</b>"
 
 #~ msgid "Adjust the size of elements on the screen."
 #~ msgstr "אפשר לכוון את גודל הרכיבים שעל המסך."

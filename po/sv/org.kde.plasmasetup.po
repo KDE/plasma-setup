@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kiss\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"POT-Creation-Date: 2026-12-01 01:02+0000\n"
 "PO-Revision-Date: 2026-01-23 20:43+0100\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -303,6 +303,16 @@ msgstr "Sök efter språk…"
 msgid "Dark Theme"
 msgstr "Mörkt tema"
 
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Mobile</b>"
+msgstr "Välkommen till <br/><b>Plasma Mobil</b>"
+
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Desktop</b>"
+msgstr "Välkommen till<br/><b>Plasma skrivbord</b>"
+
 #: modules/time/contents/ui/main.qml:42
 #, kde-format
 msgid "Select your time zone."
@@ -384,12 +394,6 @@ msgstr "Bekräfta lösenord"
 msgctxt "@action:button"
 msgid "Finish"
 msgstr "Slutför"
-
-#~ msgid "Welcome to<br/><b>Plasma Mobile</b>"
-#~ msgstr "Välkommen till <br/><b>Plasma Mobil</b>"
-
-#~ msgid "Welcome to<br/><b>Plasma Desktop</b>"
-#~ msgstr "Välkommen till<br/><b>Plasma skrivbord</b>"
 
 #~ msgid "Adjust the size of elements on the screen."
 #~ msgstr "Justera storleken på elementen på skärmen."

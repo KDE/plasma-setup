@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-setup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"POT-Creation-Date: 2026-12-01 01:02+0000\n"
 "PO-Revision-Date: 2026-09-24 20:18-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -307,6 +307,16 @@ msgstr "ئىزدەش تىلى…"
 msgid "Dark Theme"
 msgstr "قاراڭغۇ ئۆرنەك"
 
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Mobile</b>"
+msgstr "<br/><b>Plasma كۆچمە</b> گە خۇش كەلدىڭىز"
+
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Desktop</b>"
+msgstr "<br/><b>Plasma ئۈستەلئۈستى</b> گە خۇش كەلدىڭىز"
+
 #: modules/time/contents/ui/main.qml:42
 #, kde-format
 msgid "Select your time zone."
@@ -388,9 +398,3 @@ msgstr "ئىم جەزملە"
 msgctxt "@action:button"
 msgid "Finish"
 msgstr "تامام"
-
-#~ msgid "Welcome to<br/><b>Plasma Mobile</b>"
-#~ msgstr "<br/><b>Plasma كۆچمە</b> گە خۇش كەلدىڭىز"
-
-#~ msgid "Welcome to<br/><b>Plasma Desktop</b>"
-#~ msgstr "<br/><b>Plasma ئۈستەلئۈستى</b> گە خۇش كەلدىڭىز"

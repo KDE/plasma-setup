@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kiss\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"POT-Creation-Date: 2026-12-01 01:02+0000\n"
 "PO-Revision-Date: 2026-10-31 17:23+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -305,6 +305,16 @@ msgstr "ابحث اللغات…"
 msgid "Dark Theme"
 msgstr "سمة مظلمة"
 
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Mobile</b>"
+msgstr "مرحبًا في<br/><b>بلازما الجوال</b>"
+
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Desktop</b>"
+msgstr "مرحبًا بك في <br/><b>سطح مكتب البلازما</b>"
+
 #: modules/time/contents/ui/main.qml:42
 #, kde-format
 msgid "Select your time zone."
@@ -384,12 +394,6 @@ msgstr "أكّد"
 msgctxt "@action:button"
 msgid "Finish"
 msgstr "أنهِ"
-
-#~ msgid "Welcome to<br/><b>Plasma Mobile</b>"
-#~ msgstr "مرحبًا في<br/><b>بلازما الجوال</b>"
-
-#~ msgid "Welcome to<br/><b>Plasma Desktop</b>"
-#~ msgstr "مرحبًا بك في <br/><b>سطح مكتب البلازما</b>"
 
 #~ msgid "Adjust the size of elements on the screen."
 #~ msgstr "اضبط حجم العناصر على الشاشة."

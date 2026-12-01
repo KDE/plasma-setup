@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-setup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"POT-Creation-Date: 2026-12-01 01:02+0000\n"
 "PO-Revision-Date: 2025-11-16 17:29+0400\n"
 "Last-Translator: Kheyyam <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -307,6 +307,16 @@ msgstr "Dilləri axtarmaq..."
 msgid "Dark Theme"
 msgstr "Qaranlıq görünüş"
 
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Mobile</b>"
+msgstr "<br/><b>Plasma Mobile</b> Sizi Salamlayır"
+
+#: modules/prepareutil/prepareutil.cpp:111
+#, kde-format
+msgid "Welcome to<br/><b>Plasma Desktop</b>"
+msgstr "<br/><b>Plasma Masaüstü</b> Sizi Salamlayır"
+
 #: modules/time/contents/ui/main.qml:42
 #, kde-format
 msgid "Select your time zone."
@@ -388,12 +398,6 @@ msgstr "Şifrənin təsdiqi"
 msgctxt "@action:button"
 msgid "Finish"
 msgstr "Tamamlandı"
-
-#~ msgid "Welcome to<br/><b>Plasma Mobile</b>"
-#~ msgstr "<br/><b>Plasma Mobile</b> Sizi Salamlayır"
-
-#~ msgid "Welcome to<br/><b>Plasma Desktop</b>"
-#~ msgstr "<br/><b>Plasma Masaüstü</b> Sizi Salamlayır"
 
 #~ msgid "Adjust the size of elements on the screen."
 #~ msgstr "Ekrandakı elementlərin ölçüsünü tənzimləyin."
