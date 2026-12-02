@@ -302,12 +302,12 @@ msgstr "深色主题"
 #: modules/prepareutil/prepareutil.cpp:111
 #, kde-format
 msgid "Welcome to<br/><b>Plasma Mobile</b>"
-msgstr ""
+msgstr "欢迎使用<br/><b>Plasma Mobile</b>"
 
 #: modules/prepareutil/prepareutil.cpp:111
 #, kde-format
 msgid "Welcome to<br/><b>Plasma Desktop</b>"
-msgstr ""
+msgstr "欢迎使用<br/><b>Plasma 桌面</b>"
 
 #: modules/time/contents/ui/main.qml:42
 #, kde-format
