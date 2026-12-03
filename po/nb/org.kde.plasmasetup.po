@@ -308,12 +308,12 @@ msgstr "Mørkt tema"
 #: modules/prepareutil/prepareutil.cpp:111
 #, kde-format
 msgid "Welcome to<br/><b>Plasma Mobile</b>"
-msgstr ""
+msgstr "Velkommen til<br/><b>Plasma Mobile</b>"
 
 #: modules/prepareutil/prepareutil.cpp:111
 #, kde-format
 msgid "Welcome to<br/><b>Plasma Desktop</b>"
-msgstr ""
+msgstr "Velkommen til<br/><b>Plasma-skrivebordet</b>"
 
 #: modules/time/contents/ui/main.qml:42
 #, kde-format
