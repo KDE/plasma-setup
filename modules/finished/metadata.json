@@ -46,6 +46,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -90,6 +91,7 @@
         "Description[tr]": "İlk sistem ayarlaması tamamlandığında gösterilir ve kullanıcı ayarları işleyebilir.",
         "Description[ug]": "سىستېما تەڭشەشنى دەسلەپلەشتۈرۈش تاماملانغاندىن كېيىن كۆرۈنىدۇ ۋە ئىشلەتكۈچى ئۆزگىرىشنى يوللىيالايدۇ.",
         "Description[uk]": "Буде показано після завершення початкового налаштовування системи, і користувач зможе вносити зміни.",
+        "Description[uz]": "Dastlabki tizim sozlaş yakunlanganda va foydalanuvçi özgarişlarni tasdiqlaşi mumkin bölganda körsatiladi.",
         "Description[zh_CN]": "在初始系统设置完成后显示，此时用户可以提交更改。",
         "Description[zh_TW]": "在初始系統設定完成時顯示，讓使用者能提交變更。",
         "Id": "org.kde.plasmasetup.finished",
@@ -100,6 +102,7 @@
         "Name[ca@valencia]": "Finalització",
         "Name[ca]": "Finalització",
         "Name[cs]": "Dokončit",
+        "Name[el]": "Τέλος",
         "Name[es]": "Terminar",
         "Name[fi]": "Viimeistele",
         "Name[fr]": "Terminer",
@@ -122,6 +125,7 @@
         "Name[sr]": "Завршетак",
         "Name[tr]": "Bitir",
         "Name[uk]": "Завершення",
+        "Name[uz]": "Tugatiş",
         "Name[zh_CN]": "完成",
         "Name[zh_TW]": "完成",
         "Version": "1.0"

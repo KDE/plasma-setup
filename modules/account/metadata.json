@@ -46,6 +46,7 @@
                 "Name[tr]": "Carl Schwan",
                 "Name[ug]": "Carl Schwan",
                 "Name[uk]": "Carl Schwan",
+                "Name[uz]": "Carl Schwan",
                 "Name[zh_CN]": "Carl Schwan",
                 "Name[zh_TW]": "Carl Schwan"
             }
@@ -90,6 +91,7 @@
         "Description[tr]": "Kullanıcının hesap adını ayarlamasına olanak tanır.",
         "Description[ug]": "ئىشلەتكۈچىنىڭ ھېساب ئاتىنى تەڭشىشىگە يول قويىدۇ.",
         "Description[uk]": "Дозволити користувачеві встановлювати назву облікового запису.",
+        "Description[uz]": "Foydalanuvçiga hisob nomini kiritiş imkonini beradi.",
         "Description[zh_CN]": "允许用户设置账户名称。",
         "Description[zh_TW]": "允許使用者設定帳號名稱。",
         "Id": "org.kde.plasmasetup.account",
@@ -135,6 +137,7 @@
         "Name[tr]": "Senin Hakkında",
         "Name[ug]": "ھەققىڭىزدە",
         "Name[uk]": "Про себе",
+        "Name[uz]": "Siz haqingizda",
         "Name[zh_CN]": "个人信息",
         "Name[zh_TW]": "關於您",
         "Version": "1.0"

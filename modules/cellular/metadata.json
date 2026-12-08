@@ -46,6 +46,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -90,6 +91,7 @@
         "Description[tr]": "Kullanıcının hücresel ağı yapılandırmasına olanak tanır.",
         "Description[ug]": "ئىشلەتكۈچىنىڭ كۆچمە تورنى سەپلىشىگە يول قويىدۇ.",
         "Description[uk]": "Дозволити користувачеві налаштовувати стільникову мережу.",
+        "Description[uz]": "Foydalanuvçiga mobil aloqa tarmoğini sozlaş imkonini beradi.",
         "Description[zh_CN]": "允许用户配置移动网络。",
         "Description[zh_TW]": "允許使用者設定行動網路。",
         "Id": "org.kde.plasmasetup.cellular",
@@ -134,6 +136,7 @@
         "Name[tr]": "Hücresel",
         "Name[ug]": "كۆچمە تېلېفون",
         "Name[uk]": "Стільниковий",
+        "Name[uz]": "Mobil aloqa",
         "Name[zh_CN]": "移动网络",
         "Name[zh_TW]": "行動電話"
     },

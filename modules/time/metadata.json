@@ -46,6 +46,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             },
@@ -93,6 +94,7 @@
                 "Name[tr]": "Kristen McWilliam",
                 "Name[ug]": "Kristen McWilliam",
                 "Name[uk]": "Kristen McWilliam",
+                "Name[uz]": "Kristen McWilliam",
                 "Name[zh_CN]": "Kristen McWilliam",
                 "Name[zh_TW]": "Kristen McWilliam"
             }
@@ -137,6 +139,7 @@
         "Description[tr]": "Kullanıcının zaman dilimini ayarlamasına olanak tanır.",
         "Description[ug]": "ئىشلەتكۈچىنىڭ ۋاقىت رايونىنى تەڭشىشىگە يول قويىدۇ.",
         "Description[uk]": "Дозволити користувачеві встановлювати часовий пояс.",
+        "Description[uz]": "Foydalanuvçiga vaqt mintaqasini belgilaş imkonini beradi.",
         "Description[zh_CN]": "允许用户设置时区。",
         "Description[zh_TW]": "允許使用者設定時區。",
         "Id": "org.kde.plasmasetup.time",
@@ -183,6 +186,7 @@
         "Name[tr]": "Tarih ve Zaman",
         "Name[ug]": "ۋاقىت ۋە چېسلا",
         "Name[uk]": "Час і дата",
+        "Name[uz]": "Vaqt va sana",
         "Name[zh_CN]": "时间和日期",
         "Name[zh_TW]": "時間與日期",
         "Version": "1.0"

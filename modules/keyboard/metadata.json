@@ -46,6 +46,7 @@
                 "Name[tr]": "Kristen McWilliam",
                 "Name[ug]": "Kristen McWilliam",
                 "Name[uk]": "Kristen McWilliam",
+                "Name[uz]": "Kristen McWilliam",
                 "Name[zh_CN]": "Kristen McWilliam",
                 "Name[zh_TW]": "Kristen McWilliam"
             }
@@ -89,6 +90,7 @@
         "Description[tr]": "Kullanıcının klavye yerleşimini seçmesine olanak tanır.",
         "Description[ug]": "ئىشلەتكۈچىنىڭ ھەرپتاختا جايلاشتۇرۇلۇشىنى تاللىشىغا يول قويىدۇ.",
         "Description[uk]": "Дозволити користувачеві вибирати розкладку клавіатури.",
+        "Description[uz]": "Foydalanuvçiga klaviatura tartibini tanlaş imkonini beradi.",
         "Description[zh_CN]": "允许用户选择键盘布局。",
         "Description[zh_TW]": "允許使用者選擇鍵盤佈局。",
         "Id": "org.kde.plasmasetup.keyboard",
@@ -133,6 +135,7 @@
         "Name[tr]": "Klavye Yerleşimi",
         "Name[ug]": "ھەرپتاختا جايلاشتۇرۇلۇشى",
         "Name[uk]": "Розкладка клавіатури",
+        "Name[uz]": "Tugmalar tartibi",
         "Name[zh_CN]": "键盘布局",
         "Name[zh_TW]": "鍵盤佈局",
         "Website": "https://kde.org"

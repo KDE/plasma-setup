@@ -46,6 +46,7 @@
                 "Name[tr]": "Kristen McWilliam",
                 "Name[ug]": "Kristen McWilliam",
                 "Name[uk]": "Kristen McWilliam",
+                "Name[uz]": "Kristen McWilliam",
                 "Name[zh_CN]": "Kristen McWilliam",
                 "Name[zh_TW]": "Kristen McWilliam"
             }
@@ -88,6 +89,7 @@
         "Description[tr]": "Kullanıcının sistem makine adını ayarlamasına olanak tanır.",
         "Description[ug]": "ئىشلەتكۈچىنىڭ سىستېما مۇلازىمېتىر ئاتىنى تەڭشىشىگە يول قويىدۇ.",
         "Description[uk]": "Дозволити користувачеві встановлювати назву вузла систми.",
+        "Description[uz]": "Foydalanuvçiga kompyuterning tizim nomini belgilaş imkonini beradi.",
         "Description[zh_CN]": "允许用户设置系统主机名。",
         "Description[zh_TW]": "允許使用者設定系統主機名稱。",
         "Id": "org.kde.plasmasetup.hostname",
@@ -132,6 +134,7 @@
         "Name[tr]": "Makine Adı",
         "Name[ug]": "مۇلازىمېتىر ئاتى",
         "Name[uk]": "Назва вузла",
+        "Name[uz]": "Kompyuter nomi (Hostname)",
         "Name[zh_CN]": "主机名",
         "Name[zh_TW]": "主機名稱",
         "Website": "https://kde.org"

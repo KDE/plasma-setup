@@ -46,6 +46,7 @@
                 "Name[tr]": "Kristen McWilliam",
                 "Name[ug]": "Kristen McWilliam",
                 "Name[uk]": "Kristen McWilliam",
+                "Name[uz]": "Kristen McWilliam",
                 "Name[zh_CN]": "Kristen McWilliam",
                 "Name[zh_TW]": "Kristen McWilliam"
             }
@@ -90,6 +91,7 @@
         "Description[tr]": "Kullanıcının sistem dilini ayarlamasına olanak tanır.",
         "Description[ug]": "ئىشلەتكۈچىنىڭ سىستېما تىلىنى تەڭشىشىگە يول قويىدۇ.",
         "Description[uk]": "Дозволити користувачеві встановлювати мову інтерфейсу системи.",
+        "Description[uz]": "Foydalanuvçiga tizim tilini belgilaş imkonini beradi.",
         "Description[zh_CN]": "允许用户设置系统语言。",
         "Description[zh_TW]": "允許使用者設定系統語言。",
         "Id": "org.kde.plasmasetup.language",
@@ -137,6 +139,7 @@
         "Name[tr]": "Dil",
         "Name[ug]": "تىل",
         "Name[uk]": "Мова",
+        "Name[uz]": "Til",
         "Name[zh_CN]": "语言",
         "Name[zh_TW]": "語言",
         "Website": "https://kde.org"

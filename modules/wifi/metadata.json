@@ -46,6 +46,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -90,6 +91,7 @@
         "Description[tr]": "Kullanıcının bir Wi-Fi ağına bağlanmasına olanak tanır.",
         "Description[ug]": "ئىشلەتكۈچىنىڭ Wi-Fi تورىغا باغلىنىشىغا يول قويىدۇ.",
         "Description[uk]": "Дозволити користувачеві встановлювати з'єднання з мережею Wi-Fi.",
+        "Description[uz]": "Foydalanuvçiga Wi-Fi tarmoğiga ulaniş imkonini beradi.",
         "Description[zh_CN]": "允许用户连接到 Wi-Fi 网络。",
         "Description[zh_TW]": "允許使用者連線到 Wi-Fi 網路。",
         "Id": "org.kde.plasmasetup.wifi",
@@ -136,6 +138,7 @@
         "Name[tr]": "Ağ",
         "Name[ug]": "تور",
         "Name[uk]": "Мережа",
+        "Name[uz]": "Tarmoq",
         "Name[zh_CN]": "网络",
         "Name[zh_TW]": "網路"
     },

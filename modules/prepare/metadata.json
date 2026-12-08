@@ -46,6 +46,7 @@
                 "Name[tr]": "Carl Schwan",
                 "Name[ug]": "Carl Schwan",
                 "Name[uk]": "Carl Schwan",
+                "Name[uz]": "Carl Schwan",
                 "Name[zh_CN]": "Carl Schwan",
                 "Name[zh_TW]": "Carl Schwan"
             }
@@ -90,6 +91,7 @@
         "Description[tr]": "Kullanıcının onu kullanmadan önce ortamı yapılandırmasına olanak tanır.",
         "Description[ug]": "ئىشلەتكۈچىنىڭ سىستېما مۇھىتىنى ئىشلىتىشتىن ئىلگىرى ئۇنى سەپلىشىگە يول قويىدۇ.",
         "Description[uk]": "Дозволяє користувачеві налаштовувати середовище до його використання.",
+        "Description[uz]": "Foydalanuvçiga iş muhitini işlatişdan oldin sozlaş imkonini beradi.",
         "Description[zh_CN]": "允许用户在使用系统环境之前对其进行配置。",
         "Description[zh_TW]": "允許使用者在使用環境前先把它設定好。",
         "Id": "org.kde.plasmasetup.prepare",
@@ -135,6 +137,7 @@
         "Name[tr]": "Başlamadan Önce…",
         "Name[ug]": "باشلاشتىن ئىلگىرى…",
         "Name[uk]": "Перш, ніж ми почнемо.",
+        "Name[uz]": "Boşlaşimizdan oldin…",
         "Name[zh_CN]": "在开始之前…",
         "Name[zh_TW]": "開始之前…",
         "Version": "1.0"
