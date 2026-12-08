@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: plasma-setup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:02+0000\n"
-"PO-Revision-Date: 2026-10-20 12:04+0300\n"
+"PO-Revision-Date: 2026-11-29 14:52+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
@@ -202,6 +202,8 @@ msgid ""
 "Your device is almost ready.<nl/><nl/>After clicking <interface>Confirm</"
 "interface>, the system will finish initial setup."
 msgstr ""
+"Η συσκευή σας είναι σχεδόν έτοιμη.<nl/><nl/>Πατήστε <interface>Επιβεβαίωση</"
+"interface> για να ολοκληρωθεί η αρχική ρύθμιση του συστήματος."
 
 #: modules/finished/contents/ui/main.qml:33
 #, kde-format
@@ -392,12 +394,10 @@ msgid "Next"
 msgstr "Επόμενο"
 
 #: src/qml/Wizard.qml:351
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Confirm Password"
+#, kde-format
 msgctxt "@action:button"
 msgid "Confirm"
-msgstr "Επιβεβαίωση κωδικού"
+msgstr "Επιβεβαίωση"
 
 #: src/qml/Wizard.qml:370
 #, kde-format

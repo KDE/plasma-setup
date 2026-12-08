@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma-setup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:02+0000\n"
-"PO-Revision-Date: 2026-11-22 18:58+0100\n"
+"PO-Revision-Date: 2026-12-06 14:16+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -312,12 +312,12 @@ msgstr "Тъмна тема"
 #: modules/prepareutil/prepareutil.cpp:111
 #, kde-format
 msgid "Welcome to<br/><b>Plasma Mobile</b>"
-msgstr ""
+msgstr "Добре дошли в<br/><b>Plasma Mobile</b>"
 
 #: modules/prepareutil/prepareutil.cpp:111
 #, kde-format
 msgid "Welcome to<br/><b>Plasma Desktop</b>"
-msgstr ""
+msgstr "Добре дошли в<br/><b>Plasma Desktop</b>"
 
 #: modules/time/contents/ui/main.qml:42
 #, kde-format
