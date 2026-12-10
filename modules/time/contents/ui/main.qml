@@ -25,11 +25,6 @@ PlasmaSetupComponents.SetupModule {
             Layout.fillWidth: true
             Layout.fillHeight: true
 
-            Frame {
-                anchors.fill: parent
-                visible: !Kirigami.Settings.isMobile
-            }
-
             Label {
                 anchors {
                     bottom: tzSelector.top
@@ -45,6 +40,7 @@ PlasmaSetupComponents.SetupModule {
             TimeZone.TimezoneSelector {
                 id: tzSelector
                 anchors.centerIn: parent
+                anchors.verticalCenterOffset: Kirigami.Settings.isMobile ? 0 : (height - Math.min(height, childrenRect.height)) / 2
                 width: Kirigami.Settings.isMobile
                     ? Math.min(parent.width, Kirigami.Units.gridUnit * 24)
                     : parent.width
