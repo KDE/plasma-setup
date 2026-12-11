@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-setup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-11-14 16:15+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -314,7 +314,7 @@ msgstr ""
 msgid "Welcome to<br/><b>Plasma Desktop</b>"
 msgstr ""
 
-#: modules/time/contents/ui/main.qml:42
+#: modules/time/contents/ui/main.qml:37
 #, kde-format
 msgid "Select your time zone."
 msgstr "Изаберите временску зону."

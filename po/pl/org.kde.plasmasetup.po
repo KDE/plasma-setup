@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kiss\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-11-11 18:04+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -320,7 +320,7 @@ msgstr "Witaj w<br/><b>Przenośnej Plazmie</b>"
 msgid "Welcome to<br/><b>Plasma Desktop</b>"
 msgstr "Witaj w<br/><b>Biurkowej Plazmie</b>"
 
-#: modules/time/contents/ui/main.qml:42
+#: modules/time/contents/ui/main.qml:37
 #, kde-format
 msgid "Select your time zone."
 msgstr "Ustaw swoją strefę czasową."

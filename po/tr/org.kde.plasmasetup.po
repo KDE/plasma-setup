@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kiss\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-10-20 19:50+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -318,7 +318,7 @@ msgstr "<b>Plasma Cep</b>’e<br/>hoş geldiniz"
 msgid "Welcome to<br/><b>Plasma Desktop</b>"
 msgstr "<b>Plasma Masaüstü</b>’ne<br/>hoş geldiniz"
 
-#: modules/time/contents/ui/main.qml:42
+#: modules/time/contents/ui/main.qml:37
 #, kde-format
 msgid "Select your time zone."
 msgstr "Zaman diliminizi seçin."

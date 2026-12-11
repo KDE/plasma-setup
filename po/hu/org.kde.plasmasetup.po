@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-setup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-06-08 22:51+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -315,7 +315,7 @@ msgstr "Üdvözli a<br/><b>Plasma Mobile</b>"
 msgid "Welcome to<br/><b>Plasma Desktop</b>"
 msgstr "Üdvözli a <br/><b>Plasma Asztal</b>"
 
-#: modules/time/contents/ui/main.qml:42
+#: modules/time/contents/ui/main.qml:37
 #, kde-format
 msgid "Select your time zone."
 msgstr "Válassza ki az időzónáját."

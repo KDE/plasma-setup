@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-setup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-11-11 15:38+0200\n"
 "Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -31,13 +31,13 @@ msgstr "toms.trasuns@posteo.net"
 #: modules/account/contents/ui/main.qml:105
 #, kde-format
 msgid "We need a few details to complete the setup."
-msgstr "Lai pabeigtu iestatīšanu, vajadzīgs nedaudz informācijas"
+msgstr "Lai pabeigtu iestatīšanu, vajadzīga nedaudz informācijas."
 
 #: modules/account/contents/ui/main.qml:125
 #, kde-format
 msgctxt "@info"
 msgid "This user will be an administrator."
-msgstr "Šis lietotājs būs administrators"
+msgstr "Šis lietotājs būs administrators."
 
 #: modules/account/contents/ui/main.qml:136
 #, kde-kuit-format
@@ -158,7 +158,7 @@ msgstr ""
 #: modules/cellular/contents/ui/main.qml:47
 #, kde-format
 msgid "You are connected to the mobile network."
-msgstr "Jūs savienojāties ar mobilo tīklu."
+msgstr "Savienojums ar mobilo tīklu ir izveidots."
 
 #: modules/cellular/contents/ui/main.qml:49
 #, kde-format
@@ -168,7 +168,7 @@ msgstr "Ierīcē ievietojiet SIM karti."
 #: modules/cellular/contents/ui/main.qml:51
 #, kde-format
 msgid "Your device does not have a modem available."
-msgstr "Jūsu ierīcē nav pieejama modema."
+msgstr "Jūsu ierīcē nav pieejams modems."
 
 #: modules/cellular/contents/ui/main.qml:63
 #, kde-format
@@ -197,9 +197,8 @@ msgid ""
 "Your device is almost ready.<nl/><nl/>After clicking <interface>Confirm</"
 "interface>, the system will finish initial setup."
 msgstr ""
-"Ierīce ir gandrīz gatava.<nl/><nl/>Pēc klikšķināšanas uz "
-"<interface>Apstiprināt</interface> būs pabeigts sistēmas sākotnējā "
-"iestatīšana."
+"Ierīce ir gandrīz gatava.<nl/><nl/>Kad noklikšķināsiet uz "
+"<interface>Apstiprināt</interface>, sistēma pabeigs sākotnējo iestatīšanu."
 
 #: modules/finished/contents/ui/main.qml:33
 #, kde-format
@@ -221,25 +220,26 @@ msgstr ""
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "What should this device be called?"
-msgstr "Kā šī ierīces sauksies?"
+msgstr "Kā sauksies šī ierīce?"
 
 #: modules/hostname/contents/ui/main.qml:105
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Hostname:"
-msgstr "Resursdators:"
+msgstr "Resursdatora nosaukums:"
 
 #: modules/hostnameutil/hostnameutil.cpp:95
 #, kde-format
 msgctxt "@info"
 msgid "Hostname cannot be empty."
-msgstr "Resursdatora ieraksts ir jāaizpilda."
+msgstr "Resursdatora nosaukums nevar būt tukšs."
 
 #: modules/hostnameutil/hostnameutil.cpp:97
 #, kde-format
 msgctxt "@info"
 msgid "Hostname cannot be “localhost” or “localhost.localdomain”."
-msgstr "Resursdatora nevar saukties „localhost“ vai „localhost.localdomain“."
+msgstr ""
+"Resursdatora nosaukums nevar būt „localhost“ vai „localhost.localdomain“."
 
 #: modules/hostnameutil/hostnameutil.cpp:99
 #, kde-format
@@ -276,7 +276,8 @@ msgstr "Resursdatora etiķetes nevar būt tukšas."
 #, kde-format
 msgctxt "@info"
 msgid "Each hostname label must be at most 63 characters."
-msgstr "Katrai resursdatora etiķetei ir jāsatur vismaz 63 rakstzīmes."
+msgstr ""
+"Katrā resursdatora nosaukuma etiķetē drīkst būt ne vairāk kā 63 rakstzīmes."
 
 #: modules/hostnameutil/hostnameutil.cpp:111
 #, kde-format
@@ -286,7 +287,7 @@ msgid ""
 "and end with a letter or number."
 msgstr ""
 "Resursdatoru nosaukumi var saturēt burtus, skaitļus un defises. Katrai "
-"etiķetei ir jāsākas un jābeidzas burtu vai ciparu."
+"etiķetei ir jāsākas un jābeidzas ar burtu vai ciparu."
 
 #: modules/keyboard/contents/ui/main.qml:189
 #, kde-format
@@ -311,14 +312,14 @@ msgstr "Tumšais motīvs"
 #: modules/prepareutil/prepareutil.cpp:111
 #, kde-format
 msgid "Welcome to<br/><b>Plasma Mobile</b>"
-msgstr "Laipni lūgti <br/><b>Plasma Mobile</b>!"
+msgstr "Laipni lūgti<br/><b>„Plasma Mobile“</b>"
 
 #: modules/prepareutil/prepareutil.cpp:111
 #, kde-format
 msgid "Welcome to<br/><b>Plasma Desktop</b>"
 msgstr "Laipni lūgti<br/><b>„Plasma“ darbvirsmā</b>"
 
-#: modules/time/contents/ui/main.qml:42
+#: modules/time/contents/ui/main.qml:37
 #, kde-format
 msgid "Select your time zone."
 msgstr "Norādiet savu laika joslu."
@@ -351,7 +352,7 @@ msgstr "Plasma Setup"
 #: src/main.cpp:37
 #, kde-format
 msgid "Make Plasma yours"
-msgstr "Padari „Plasma“ par savu"
+msgstr "Padariet „Plasma“ par savu"
 
 #: src/main.cpp:39
 #, kde-format

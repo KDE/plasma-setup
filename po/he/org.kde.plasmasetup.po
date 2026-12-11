@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-setup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-11-03 20:25+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -315,7 +315,7 @@ msgstr "ברוך בואך אל<br/><b>פלזמה לניידים</b>"
 msgid "Welcome to<br/><b>Plasma Desktop</b>"
 msgstr "ברוך בואך<br/><b>לשולחן העבודה פלזמה</b>"
 
-#: modules/time/contents/ui/main.qml:42
+#: modules/time/contents/ui/main.qml:37
 #, kde-format
 msgid "Select your time zone."
 msgstr "נא לבחור את אזור הזמן שלך."

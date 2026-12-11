@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-setup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-07-24 23:09-0500\n"
 "Last-Translator: A S Alam <aman@punlinux.org>\n"
 "Language-Team: Punjabi <kde-i18n-doc@kde.org>\n"
@@ -308,7 +308,7 @@ msgstr "<b>ਪਲਾਜ਼ਮਾ ਮੋਬਾਇਲ</b><br/>ਵਲੋਂ ਜੀ ਆ
 msgid "Welcome to<br/><b>Plasma Desktop</b>"
 msgstr "<b>ਪਲਾਜ਼ਮਾ ਡੈਸਕਟਾਪ</b></b>ਵਲੋਂ ਜੀ ਆਇਆਂ ਨੂੰ"
 
-#: modules/time/contents/ui/main.qml:42
+#: modules/time/contents/ui/main.qml:37
 #, kde-format
 msgid "Select your time zone."
 msgstr "ਆਪਣਾ ਸਮਾਂ-ਖੇਤਰ ਚੁਣੋ।"
