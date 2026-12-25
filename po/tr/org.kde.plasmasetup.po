@@ -1,21 +1,21 @@
 # Copyright (C) 2024 This file is copyright:
 # This file is distributed under the same license as the kiss package.
 #
-# SPDX-FileCopyrightText: 2024, 2025, 2026 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2024-2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kiss\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-21 00:47+0000\n"
-"PO-Revision-Date: 2026-01-07 20:17+0300\n"
-"Last-Translator: Emir SARI <emir_sari@îcloud.com>\n"
+"PO-Revision-Date: 2026-12-24 17:54+0300\n"
+"Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -218,55 +218,55 @@ msgstr "Bu aygıtın adı ne olmalı?"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Hostname:"
-msgstr "Makine adı:"
+msgstr "Ana bilgisayar adı:"
 
 #: modules/hostnameutil/hostnameutil.cpp:94
 #, kde-format
 msgctxt "@info"
 msgid "Hostname cannot be empty."
-msgstr "Makine adı boş olamaz."
+msgstr "Ana bilgisayar adı boş olamaz."
 
 #: modules/hostnameutil/hostnameutil.cpp:96
 #, kde-format
 msgctxt "@info"
 msgid "Hostname cannot be “localhost” or “localhost.localdomain”."
-msgstr "Makine adı “localhost” veya “localhost.localdomain” olamaz."
+msgstr "Ana bilgisayar adı “localhost” veya “localhost.localdomain” olamaz."
 
 #: modules/hostnameutil/hostnameutil.cpp:98
 #, kde-format
 msgctxt "@info"
 msgid "Hostname is too long (maximum 253 characters)."
-msgstr "Makine adı pek uzun (en çok 253 karakter)."
+msgstr "Ana bilgisayar adı pek uzun (en çok 253 karakter)."
 
 #: modules/hostnameutil/hostnameutil.cpp:100
 #, kde-format
 msgctxt "@info"
 msgid "Hostname cannot start with a dot."
-msgstr "Makine adı bir nokta ile başlayamaz."
+msgstr "Ana bilgisayar adı bir nokta ile başlayamaz."
 
 #: modules/hostnameutil/hostnameutil.cpp:102
 #, kde-format
 msgctxt "@info"
 msgid "Hostname cannot end with a dot."
-msgstr "Makine adı bir nokta ile bitemez."
+msgstr "Ana bilgisayar adı bir nokta ile bitemez."
 
 #: modules/hostnameutil/hostnameutil.cpp:104
 #, kde-format
 msgctxt "@info"
 msgid "Hostname cannot contain consecutive dots."
-msgstr "Makine adı birden çok sıralı nokta içeremez."
+msgstr "Ana bilgisayar adı birden çok sıralı nokta içeremez."
 
 #: modules/hostnameutil/hostnameutil.cpp:106
 #, kde-format
 msgctxt "@info"
 msgid "Hostname labels cannot be empty."
-msgstr "Makine adı etiketleri boş olamaz."
+msgstr "Ana bilgisayar adı etiketleri boş olamaz."
 
 #: modules/hostnameutil/hostnameutil.cpp:108
 #, kde-format
 msgctxt "@info"
 msgid "Each hostname label must be at most 63 characters."
-msgstr "Her bir makine adı etiketi en çok 63 karakter olmalıdır."
+msgstr "Her bir ana bilgisayar adının etiketi en çok 63 karakter olmalıdır."
 
 #: modules/hostnameutil/hostnameutil.cpp:110
 #, kde-format
@@ -275,8 +275,8 @@ msgid ""
 "Hostnames may contain letters, numbers, and hyphens. Each label must start "
 "and end with a letter or number."
 msgstr ""
-"Makine adları; harfler, rakamlar ve tireler içerebilir. Her bir etiket bir "
-"harf veya rakam ile başlayıp bitmelidir."
+"Ana bilgisayar adları; harfler, rakamlar ve tireler içerebilir. Her bir "
+"etiket bir harf veya rakam ile başlayıp bitmelidir."
 
 #: modules/keyboard/contents/ui/main.qml:188
 #, kde-format
