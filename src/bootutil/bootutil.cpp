@@ -103,6 +103,4 @@ void BootUtil::removeEmptyAutologinEntry()
     qCInfo(PlasmaSetupBootUtil) << "Removed empty autologin group from SDDM configuration.";
 }
 
-#include "bootutil.moc"
-
 #include "moc_bootutil.cpp"
