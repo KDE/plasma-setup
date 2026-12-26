@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-setup package.
 #
 # SPDX-FileCopyrightText: 2025-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-setup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2026-11-11 15:38+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -214,7 +215,7 @@ msgid ""
 "be able to sign in to your new account.<br /><br />Enjoy <b>%1</b>!"
 msgstr ""
 "Jūsu ierīce ir gatava darbam. <br /><br />Kad noklikšķināsiet uz <b>Pabeigt</"
-"b>, varēsit ierakstīties savā jaunajā kontā.<br /><br />Baudiet <b>%1</b>!"
+"b>, varēsit pierakstīties savā jaunajā kontā.<br /><br />Baudiet <b>%1</b>!"
 
 #: modules/hostname/contents/ui/main.qml:96
 #, kde-format
@@ -312,12 +313,12 @@ msgstr "Tumšais motīvs"
 #: modules/prepareutil/prepareutil.cpp:111
 #, kde-format
 msgid "Welcome to<br/><b>Plasma Mobile</b>"
-msgstr "Laipni lūgti<br/><b>„Plasma Mobile“</b>"
+msgstr "Laipni lūdzam<br/><b>„Plasma Mobile“</b>"
 
 #: modules/prepareutil/prepareutil.cpp:111
 #, kde-format
 msgid "Welcome to<br/><b>Plasma Desktop</b>"
-msgstr "Laipni lūgti<br/><b>„Plasma“ darbvirsmā</b>"
+msgstr "Laipni lūdzam<br/><b>„Plasma“ darbvirsmā</b>"
 
 #: modules/time/contents/ui/main.qml:37
 #, kde-format
@@ -440,7 +441,6 @@ msgstr "Pabeigt"
 #~ msgstr "Neizdevās atvērt datni rakstīšanai: %1"
 
 #, fuzzy
-#~| msgid "Failed to find the initial setup executable path."
 #~ msgid "Failed to find the Plasma Setup executable path."
 #~ msgstr "Neizdevās atrast sākotnējās iestatīšanas izpilddatnes ceļu."
 
