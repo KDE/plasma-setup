@@ -329,7 +329,7 @@ msgstr "Entrada no vàlida."
 #: src/main.cpp:35 src/qml/Main.qml:13
 #, kde-format
 msgid "Plasma Setup"
-msgstr "Configureu Plasma"
+msgstr "Configuració de Plasma"
 
 #: src/main.cpp:37
 #, kde-format
