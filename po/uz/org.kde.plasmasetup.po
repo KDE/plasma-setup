@@ -204,7 +204,7 @@ msgstr ""
 #, kde-format
 msgctxt "%1 is the distro name"
 msgid "Your device is now ready.<br /><br />Enjoy <b>%1</b>!"
-msgstr "Qurilmangiz endi tayyor.<br /><br /><b>%1</b>ʼdan bahramand böling!"
+msgstr "Qurilmangiz endi tayyor.<br /><br /><b>%1</b>dan bahramand böling!"
 
 #: modules/finished/contents/ui/main.qml:42
 #, kde-format
@@ -214,7 +214,7 @@ msgid ""
 "be able to sign in to your new account.<br /><br />Enjoy <b>%1</b>!"
 msgstr ""
 "Qurilmangiz endi tayyor.<br /><br /><b>Tugatiş</b> tugmasini bosganingizdan "
-"söng yangi hisobingizga kirişingiz mumkin böladi.<br /><br /><b>%1</b>ʼdan "
+"söng yangi hisobingizga kirişingiz mumkin böladi.<br /><br /><b>%1</b>dan "
 "bahramand böling!"
 
 #: modules/hostname/contents/ui/main.qml:96
@@ -312,12 +312,12 @@ msgstr "Qoronği mavzu"
 #: modules/prepareutil/prepareutil.cpp:111
 #, kde-format
 msgid "Welcome to<br/><b>Plasma Mobile</b>"
-msgstr "<b>Plasma Mobile</b>ʼga<br/>xuş kelibsiz"
+msgstr "<b>Plasma Mobile</b>ga<br/>xuş kelibsiz"
 
 #: modules/prepareutil/prepareutil.cpp:111
 #, kde-format
 msgid "Welcome to<br/><b>Plasma Desktop</b>"
-msgstr "<b>Plasma Desktop</b>ʼga<br/>xuş kelibsiz"
+msgstr "<b>Plasma Desktop</b>ga<br/>xuş kelibsiz"
 
 #: modules/time/contents/ui/main.qml:37
 #, kde-format
