@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-setup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -363,7 +363,7 @@ msgstr "© 2021—2024 KDE kopiena"
 #: src/main.cpp:44
 #, kde-format
 msgid "Remove the Plasma Setup autologin configuration."
-msgstr "Noņemt „Plasma Setup“ automātiskās ierakstīšanās konfigurāciju."
+msgstr "Noņemt „Plasma Setup“ automātiskās pierakstīšanās konfigurāciju."
 
 #: src/qml/LandingComponent.qml:224
 #, kde-format
